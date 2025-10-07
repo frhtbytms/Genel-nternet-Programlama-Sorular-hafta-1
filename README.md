@@ -1,0 +1,1 @@
+# Genel-nternet-Programlama-Sorular-hafta-1
