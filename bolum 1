@@ -1,0 +1,43 @@
+1. Aşağıdaki HTML kodunun çıktısını tahmin ediniz:
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Örnek Sayfa</title>
+</head>
+<body>
+  <h1>Merhaba Dünya!</h1>
+  <p>Bu bir paragraf.</p>
+  <a href="https://www.google.com">Google'a git</a>
+</body>
+</html>
+
+cevap:
+Merhaba Dünya!
+(Büyük başlık – h1)
+Bu bir paragraf.
+(Normal metin – p)
+🔗 Google'a git
+(Tıklanabilir bağlantı – Google’a yönlendirir)
+
+
+
+2. <div> ve <span> farki nedir?
+<div> büyük kutular gibi, sayfa düzeni için kullanılır. <span> ise metin içinde küçük şeyleri vurgulamak için. Biri blok, diğeri satır içi.Asagidaki tablo daha iyi anlamaniza yardimci olur.
+
+### 📊 Karşılaştırma Tablosu
+--- 
+
+| Özellik         | `<div>`                      | `<span>`                     |
+|-----------------|------------------------------|------------------------------|
+| Tür             | Blok düzey                   | Satır içi                    |
+| Yeni satır      | Evet                         | Hayır                        |
+| Kullanım yeri   | Büyük içerik grupları        | Metin içi küçük parçalar     |
+| Stil uygulama   | CSS ile                      | CSS ile                     |
+| Örnek           | Menü, içerik kutusu          | Kelime, ikon, sayı vurgusu   |
+
+---
+
+
+
+
+
